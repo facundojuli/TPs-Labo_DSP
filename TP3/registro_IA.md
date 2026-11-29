@@ -67,7 +67,7 @@ necesito una intuicion de la matriz R en beamforming. se que es correlacion y qu
 ```
 
 
-**12.**
+**11.**
 
 ```text
 me cierra pero me cuesta entender la matriz R. le pedi a otro claude que me una intuición y tambien falló. lo que entendí es que no depende del angulo theta_0, pero no termino de entender que informacion tiene R y como se obtiene. Ya se, X X^H, pero necesitaria verlo mejor. dame un ejemplo acotado y mas obvio de que muestra la matriz R.
@@ -77,37 +77,37 @@ me cierra pero me cuesta entender la matriz R. le pedi a otro claude que me una 
 ```text
 QUe el pico de mas grande que la apertura de rayleigh implica que probablemente haya mas de una fuente fundida en le pico?
 ```
-**12.**
+**13.**
 
 ```text
 el gráfico detecta un pico en -76°, es una rtefacto de la medicion? o ruido
 ```
 
-**12.**
+**14.**
 
 ```text
 por que sumar I*epsilon (diagonal loading) hace que MVDR se parezca a DAS?
 ```
 
-**12.**
+**15.**
 
 ```text
 y para que lo hacemos?
 ```
 
-**13.**
+**16.**
 
 ```text
 esto lo entendi bien. sigamos
 ```
 
-**14.**
+**17.**
 
 ```text
 El grafico de MUSIC, aunque distingue los picos, no tiene la forma de pico angosto que estoy acostumbrado. es por que estamos cerca del limite de resolucion? 
 ```
 
-**15.** (citando una tabla de la respuesta anterior)
+**18.** (citando una tabla de la respuesta anterior)
 
 ```text
 <!-- reply 1 -->
@@ -119,7 +119,7 @@ la fuente confiable dio afuera de la incerteza y la poco confiable casi exacta
 
 ```
 
-**16.** (citando un fragmento de la respuesta anterior)
+**19.** (citando un fragmento de la respuesta anterior)
 
 ```text
 <!-- reply 1 -->
@@ -131,7 +131,7 @@ buena analogia.
 sigamos
 ```
 
-**17.** (citando un fragmento de la respuesta anterior)
+**20.** (citando un fragmento de la respuesta anterior)
 
 ```text
 <!-- reply 1 -->
