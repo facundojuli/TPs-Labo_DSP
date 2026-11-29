@@ -128,7 +128,7 @@ la fuente confiable dio afuera de la incerteza y la poco confiable casi exacta
 buena analogia.
 
 
-sigamos
+sigamos. Queda claro lo que redacte en el análisis de la parte 5? Como lo puedo mejorar? Por que la resolución en dirección dependería del SNR?
 ```
 
 **20.** (citando un fragmento de la respuesta anterior)
