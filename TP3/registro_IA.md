@@ -27,7 +27,7 @@ agregue notebooks a la carpeta para reutilizar código de la clase.
 **4.**
 
 ```text
-necesito ayuda con el código del sintetico. seguí con doa_por_bloques y el steering perturbado
+necesito ayuda con el código del sintetico. que tengo que hacer en convertir.py? seguí con doa_por_bloques y el steering perturbado
 ```
 **5.** (respuesta a la pregunta de Claude sobre pasar el TP al dato real de LOCATA)
 
@@ -72,42 +72,67 @@ necesito una intuicion de la matriz R en beamforming. se que es correlacion y qu
 ```text
 me cierra pero me cuesta entender la matriz R. le pedi a otro claude que me una intuición y tambien falló. lo que entendí es que no depende del angulo theta_0, pero no termino de entender que informacion tiene R y como se obtiene. Ya se, X X^H, pero necesitaria verlo mejor. dame un ejemplo acotado y mas obvio de que muestra la matriz R.
 ```
+
 **12.**
+
+```text
+me ayudas a adaptar el codigo del notebook del barrido das para responder las preguntas del tp parte 2?.
+```
+
+**13.**
 
 ```text
 QUe el pico de mas grande que la apertura de rayleigh implica que probablemente haya mas de una fuente fundida en le pico?
 ```
-**13.**
+**14.**
 
 ```text
 el gráfico detecta un pico en -76°, es una rtefacto de la medicion? o ruido
 ```
 
-**14.**
+**15.**
 
 ```text
-por que sumar I*epsilon (diagonal loading) hace que MVDR se parezca a DAS?
+ahora tengo que adaptar el codigo de los notebooks de mvdr para contestar los 3 puntos de la parte 3
 ```
 
 **15.**
 
 ```text
-y para que lo hacemos?
+por que sumar I*epsilon (diagonal loading) hace que MVDR se parezca a DAS?
 ```
 
 **16.**
 
 ```text
-esto lo entendi bien. sigamos
+y para que lo hacemos?
 ```
 
 **17.**
 
 ```text
+esto lo entendi bien. sigamos
+```
+
+**18.**
+
+```text
+sirven los notebooks para hacer la parte de music? hay que justificar la eleccion de p con los autovalores (ver error frecuente al final del TP)
+```
+
+**19.**
+
+```text
 El grafico de MUSIC, aunque distingue los picos, no tiene la forma de pico angosto que estoy acostumbrado. es por que estamos cerca del limite de resolucion? 
 ```
 
-**18.** (citando una tabla de la respuesta anterior)
+**20.**
+
+```text
+comparame los metodos en un grafico para la parte 5
+```
+
+**21.** (citando una tabla de la respuesta anterior)
 
 ```text
 <!-- reply 1 -->
@@ -119,7 +144,7 @@ la fuente confiable dio afuera de la incerteza y la poco confiable casi exacta
 
 ```
 
-**19.** (citando un fragmento de la respuesta anterior)
+**22.** (citando un fragmento de la respuesta anterior)
 
 ```text
 <!-- reply 1 -->
@@ -131,7 +156,7 @@ buena analogia.
 sigamos. Queda claro lo que redacte en el análisis de la parte 5? Como lo puedo mejorar? Por que la resolución en dirección dependería del SNR?
 ```
 
-**20.** (citando un fragmento de la respuesta anterior)
+**23.** (citando un fragmento de la respuesta anterior)
 
 ```text
 <!-- reply 1 -->
@@ -146,61 +171,61 @@ crea el registro de ia
 
 ## Registro GPT
 
-**21.**
+**24.**
 
 ```text
 que conviene remarcar en esta figura, que la grilla aalcanza, o que ya se ve la diferencia de resolucione ntre metodos?
 ```
 
-**22.**
+**25.**
 
 ```text
 está bien decir que la unicadiferencia con das es la diferencia en el paso de grilla de -30°?
 ```
 
-**23.**
+**26.**
 
 ```text
 No termino de entender el tema de elegir p mirando los ava. como es lo del salto entre segundo y tercer autovalor?
 ```
 
-**24.**
+**27.**
 
 ```text
 no me termina de quedar clara la diferencia entre los picos, como detecto cual es la valida?
 ```
 
-**25.**
+**28.**
 
 ```text
 calcula la media y desvio del DOA
 ```
 
-**26.**
+**29.**
 
 ```text
 Ahi las estoy comparando y me llama la atencion la diferenci entre los errores
 ```
 
-**27.**
+**30.**
 
 ```text
 que informacion perdemos cuando comparamos los barridos normalizados? no se puede comparar directamente viendo la potencia de salida?
 ```
 
-**28.**
+**31.**
 
 ```text
 me sorprende que das mantenga practicamente intacta la resolucion cuando aumente el SNR, mientra suq en MVDR y MUSIC si se ve una mejora, por que se da esto?
 ```
 
-**29.**
+**32.**
 
 ```text
 que podriamso cambiar del arrreglo o la adquisicion para mejorar la capacidad de distinguir las dos fuentes?
 ```
 
-**30.**
+**33.**
 
 ```text
 armame un registro IA con los prompts que te mande respecto al TP3 de beamforming. respetá el formato y sintaxis que uso mi compañero para colocar en un documento tipo markdown
