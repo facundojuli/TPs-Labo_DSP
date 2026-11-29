@@ -200,7 +200,7 @@ me sorprende que das mantenga practicamente intacta la resolucion cuando aumente
 que podriamso cambiar del arrreglo o la adquisicion para mejorar la capacidad de distinguir las dos fuentes?
 ```
 
-**29.**
+**30.**
 
 ```text
 armame un registro IA con los prompts que te mande respecto al TP3 de beamforming. respetá el formato y sintaxis que uso mi compañero para colocar en un documento tipo markdown
