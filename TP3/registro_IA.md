@@ -142,3 +142,66 @@ me gustó esto, como lo puedo dejar mas claro en el analisis?
 
 crea el registro de ia
 ```
+
+
+## Registro GPT
+
+**21.**
+
+```text
+que conviene remarcar en esta figura, que la grilla aalcanza, o que ya se ve la diferencia de resolucione ntre metodos?
+```
+
+**22.**
+
+```text
+está bien decir que la unicadiferencia con das es la diferencia en el paso de grilla de -30°?
+```
+
+**23.**
+
+```text
+No termino de entender el tema de elegir p mirando los ava. como es lo del salto entre segundo y tercer autovalor?
+```
+
+**24.**
+
+```text
+no me termina de quedar clara la diferencia entre los picos, como detecto cual es la valida?
+```
+
+**25.**
+
+```text
+calcula la media y desvio del DOA
+```
+
+**26.**
+
+```text
+Ahi las estoy comparando y me llama la atencion la diferenci entre los errores
+```
+
+**27.**
+
+```text
+que informacion perdemos cuando comparamos los barridos normalizados? no se puede comparar directamente viendo la potencia de salida?
+```
+
+**28.**
+
+```text
+me sorprende que das mantenga practicamente intacta la resolucion cuando aumente el SNR, mientra suq en MVDR y MUSIC si se ve una mejora, por que se da esto?
+```
+
+**29.**
+
+```text
+que podriamso cambiar del arrreglo o la adquisicion para mejorar la capacidad de distinguir las dos fuentes?
+```
+
+**29.**
+
+```text
+armame un registro IA con los prompts que te mande respecto al TP3 de beamforming. respetá el formato y sintaxis que uso mi compañero para colocar en un documento tipo markdown
+```
