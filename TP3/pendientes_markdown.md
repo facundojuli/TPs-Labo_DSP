@@ -38,6 +38,6 @@ Revisión del 28/11. Se va tachando a medida que se corrige cada parte.
 
 - [x] Sacar los títulos de párrafo en negrita, los `### Análisis —` y las negritas sueltas: un solo concepto en negrita por celda, prosa corrida.
 - [x] Borrar los textos de ejemplo "*Tu análisis de la parte N, acá.*" (Partes 1 a 5). Partes 1 a 4 hechas.
-- [ ] Firma: grupo, integrantes, extensiones.
+- [x] Firma: grupo, integrantes, extensiones.
 - [x] Crear `registro_IA.md` (faltan las preguntas de Facundo y de otras conversaciones).
 - [ ] Borrar este archivo antes de entregar.
