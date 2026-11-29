@@ -29,45 +29,38 @@ agregue notebooks a la carpeta para reutilizar código de la clase.
 ```text
 necesito ayuda con el código del sintetico. seguí con doa_por_bloques y el steering perturbado
 ```
-
-**5.**
-
-```text
-sí, seguí con el barrido de resolución de la 5.3
-```
-
-**6.**
-
-```text
-sí, arranquemos con la parte 1
-```
-
-
-**7.**
-
-```text
-sigamos con el codigo. despues vamos a charlar sobre el markdown que escriba.
-```
-
-**8.** (respuesta a la pregunta de Claude sobre pasar el TP al dato real de LOCATA)
+**5.** (respuesta a la pregunta de Claude sobre pasar el TP al dato real de LOCATA)
 
 ```text
 no lo pude extraer el zip porque no tengo suficiente espacio en disco. capaz mi compañero lo extraia en su computadora. si ves valor en cambiar ahora, intenta algun work-around. sino, sigamos con el sintetico y despues cuando este todo lo probamos
 ```
-
-**9.**
+**6.**
 
 ```text
 agregá dev.zip al gitignore y reapuntá la parte 4 a X R y P_FUENTES. 
 ```
 
-
-**10.**
+**7.**
 
 ```text
-amigo leete el markdown, fijate que onda. despues voy a necesitar una dinamica distinta a lo habitual. me faltan muchos conceptos del tp. voy a necesitar que me expliques las decisiones, lo que queremos lograr, los resultados obtenidos, etc.
+sí, arranquemos con la parte 1
 ```
-**11.**
+
+**8.**
+
+```text
+ayudame a elegir el arreglo en base a la cota de campo lejano y evitar aliasing
+```
+
+
+**9.**
+
+```text
+que implica que el microfono 10 tenga 6db mmenos de potencia?
+```
+
+
+**10.** (Otra conversación de Claude)
 
 ```text
 necesito una intuicion de la matriz R en beamforming. se que es correlacion y que se usa como barriendo el angulo theta_0 pero no me queda claro, va a aumentar de valor cuando esté apuntado al angulo correcto?
@@ -79,11 +72,27 @@ necesito una intuicion de la matriz R en beamforming. se que es correlacion y qu
 ```text
 me cierra pero me cuesta entender la matriz R. le pedi a otro claude que me una intuición y tambien falló. lo que entendí es que no depende del angulo theta_0, pero no termino de entender que informacion tiene R y como se obtiene. Ya se, X X^H, pero necesitaria verlo mejor. dame un ejemplo acotado y mas obvio de que muestra la matriz R.
 ```
+**12.**
+
+```text
+QUe el pico de mas grande que la apertura de rayleigh implica que probablemente haya mas de una fuente fundida en le pico?
+```
+**12.**
+
+```text
+el gráfico detecta un pico en -76°, es una rtefacto de la medicion? o ruido
+```
 
 **12.**
 
 ```text
 por que sumar I*epsilon (diagonal loading) hace que MVDR se parezca a DAS?
+```
+
+**12.**
+
+```text
+y para que lo hacemos?
 ```
 
 **13.**
